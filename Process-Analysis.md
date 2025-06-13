@@ -69,12 +69,6 @@ For each analyzed process:
 - Thread and child process count
 - Open file descriptors count
 
-## Requirements
-
-- Linux system with `/proc` filesystem
-- Bash shell
-- Standard GNU utilities (ps, awk, etc.)
-
 ## Notes
 
 - Run with `sudo` for complete process information
