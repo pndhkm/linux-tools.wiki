@@ -1,8 +1,3 @@
-
-# Process Analysis
-
-A Linux bash script to analyze and monitor system processes by CPU and Memory usage with detailed process information.
-
 ## Features
 
 - View top CPU-consuming processes
