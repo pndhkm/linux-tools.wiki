@@ -39,19 +39,24 @@ bash <(curl -s https://raw.githubusercontent.com/pndhkm/linux-tools/main/process
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/pndhkm/linux-tools/main/process_analysis.sh) memory -n 2
 ```
+3. **Analyze top 3 CPU-consuming processes for a specific user**: 
+```bash
+bash <(curl -s https://raw.githubusercontent.com/pndhkm/linux-tools/main/process_analysis.sh) cpu -n 3 --user jhon
+```
 
-3. **Analyze both CPU and Memory (top 5 processes each - default)**:
+4. **Analyze both CPU and Memory (top 5 processes each - default)**:
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/pndhkm/linux-tools/main/process_analysis.sh)
 ```
 
 ## Options
 
-| Option | Description                          | Default Value |
-|--------|--------------------------------------|---------------|
-| `cpu`  | Show only CPU analysis               | N/A           |
-| `memory` | Show only Memory analysis          | N/A           |
-| `-n N` | Number of top processes to display   | 5             |
+| Option              | Description                             | Default Value |
+| ------------------- | --------------------------------------- | ------------- |
+| `cpu`               | Show only CPU usage analysis            | `all`         |
+| `memory`            | Show only Memory usage analysis         | `all`         |
+| `-n`, `--number`            | Number of top processes to display      | `5`           |
+| `-u`, `--user`  | Filter processes by specific user | `all`   |
 
 ## Output Includes
 
